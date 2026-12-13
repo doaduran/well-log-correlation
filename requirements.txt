@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+numpy==2.5.3
+pandas==3.0.6
+matplotlib==3.11.2
+ipykernel==7.4.0
